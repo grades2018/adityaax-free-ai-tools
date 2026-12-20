@@ -130,6 +130,7 @@ This repository aims to collect them all in one place.
 | 67 | 📊 | Smallppt | https://smallppt.com/ | 🔴 Limited | AI-powered presentation maker for creating professional slides |
 | 68 | 🧩 💻 | YYLO | https://yylo.dev/ | 🟢 Unlimited | Open-source command-line orchestrator for AI coding agents with typed task and merge workflows — free, MIT, BYOK |
 | 69 | 🌍 🎨 | Manga Translator | https://www.mangatranslate.com/ | 🔵 Resetting Limits | AI-powered manga translation with original artwork preservation |
+| 70 | 🎧 | ReMynd | https://remyndai.com | Free plan available | macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support |
 
 ---
 
